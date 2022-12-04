@@ -26,3 +26,9 @@ $$\lim_{x \to 0}\frac{sin(x)}{x}=1$$
 ---|---|---
 苹果|100|1
 苹果|100|1
+
+
+
+`import sys`
+
+`print(sys.path)`
