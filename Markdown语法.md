@@ -9,7 +9,10 @@
 
 
 ## 这是二级标题
-![](C:\Users\15516\Desktop\hello\2022-12-04-11-25-20.png)
+
+![image](https://user-images.githubusercontent.com/80189680/205473475-c0103260-1119-4feb-8c14-7897d1536e3b.png)
+
+
 
 Latex公式：
 
